@@ -1,0 +1,42 @@
+[
+  {
+    "file": "psl-2025-10-06.dat",
+    "url": "https://raw.githubusercontent.com/publicsuffix/list/0673151c3d770cbe2bdd0116ca615f24e73d370e/public_suffix_list.dat",
+    "sha256": "d4be6a765ddf305eb66f10850f2386062e385092753a40f8e0a63382256ec77b"
+  },
+  {
+    "file": "cisco-2025-10-06.zip",
+    "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m-2025-10-06.csv.zip",
+    "sha256": "349f6abae462550cce1eaa1083cae40bd013b525603664f245c0cec0486b5f96"
+  },
+  {
+    "file": "psl-2025-10-13.dat",
+    "url": "https://raw.githubusercontent.com/publicsuffix/list/c002d19a8ca969110dd8a3838d972ca293bdc48f/public_suffix_list.dat",
+    "sha256": "2212d8a16e80cad982b5c76ec501b2f6fa4287ab1773c4722bc50256288a43cc"
+  },
+  {
+    "file": "cisco-2025-10-13.zip",
+    "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m-2025-10-13.csv.zip",
+    "sha256": "22ca7fef69165fc596be260f6d44ec7d16c97a4e35a820188ccbd83987c223ac"
+  },
+  {
+    "file": "psl-2025-10-20.dat",
+    "url": "https://raw.githubusercontent.com/publicsuffix/list/399792921792cacc483219997697443b49b6976f/public_suffix_list.dat",
+    "sha256": "98afed2cd366e568667637d51b88628d302f52ed716400af3dc57830ca1b186a"
+  },
+  {
+    "file": "cisco-2025-10-20.zip",
+    "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m-2025-10-20.csv.zip",
+    "sha256": "d45dcb3fa2984de1a99ffa2c378f1813927069a792f22cf223373345bf5f1f8f"
+  },
+  {
+    "file": "psl-2025-10-27.dat",
+    "url": "https://raw.githubusercontent.com/publicsuffix/list/8515b0cb8b0e2941a37803493c9d68f1c7ceb67e/public_suffix_list.dat",
+    "sha256": "cd74fdf27556faad35951819315c60e15d0709e5d6fe1cdb6614d967e082e676"
+  },
+  {
+    "file": "cisco-2025-10-27.zip",
+    "url": "https://s3-us-west-1.amazonaws.com/umbrella-static/top-1m-2025-10-27.csv.zip",
+    "sha256": "5c25045c30a10e6b76d2f57922dd6c7527d6318d3913b819961ede0cca47278e"
+  }
+]

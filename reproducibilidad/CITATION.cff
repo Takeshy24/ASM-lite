@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Reingreso de dominios y umbrales de revisión en inventarios web derivados de Tranco"
+message: "Cite este paquete cuando utilice el código o los resultados agregados."
+type: software
+version: 1.0.0
+authors:
+  - family-names: "Verástegui Castillo"
+    given-names: "Christian Eduardo"
+    orcid: "https://orcid.org/0009-0004-3967-9070"
+  - family-names: "Velasquez Diaz"
+    given-names: "Takeshy Jesús"
+    orcid: "https://orcid.org/0009-0004-2285-2447"

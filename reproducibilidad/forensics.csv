@@ -1,0 +1,4 @@
+previous,date,same_provider_configuration,list_id,exits,return_7d,return_14d,rank_100001_110000,rank_110001_200000,outside_top_200000,psl_rules_added,psl_rules_removed,cisco_published_rows_previous,cisco_published_rows_current,exit_domains_matching_changed_public_psl_rule
+2025-10-06,2025-10-13,True,GV2PK,2778,1552,1615,2363,347,68,6,2,1000000,1000000,0
+2025-10-13,2025-10-20,True,2NKY9,4827,15,25,2068,2737,22,1,0,1000000,1000000,0
+2025-10-20,2025-10-27,True,4N37X,1933,36,59,1460,444,29,21,2,1000000,1000000,0
