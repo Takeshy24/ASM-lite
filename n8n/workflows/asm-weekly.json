@@ -1,0 +1,480 @@
+{
+  "id": "asmAuthorizedWeekly2026",
+  "name": "ASM Lite | Monitoreo autorizado Streamlit",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "triggerAtDay": [
+                0
+              ],
+              "triggerAtHour": 2
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "id": "asm-2026-1",
+      "name": "1 Schedule semanal",
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.ASM_API_URL}}/api/internal/monitor/scope",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify({execution_id:$execution.id,mode:'authorized',domain:$env.ASM_MONITOR_DOMAIN})}}",
+        "options": {
+          "timeout": 900000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000,
+      "id": "asm-2026-2",
+      "name": "2 Alcance autorizado",
+      "position": [
+        230,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.ASM_API_URL}}/api/internal/monitor/discover",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify($json)}}",
+        "options": {
+          "timeout": 900000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000,
+      "id": "asm-2026-3",
+      "name": "3 Descubrimiento CT DNS",
+      "position": [
+        460,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.ASM_API_URL}}/api/internal/monitor/probe",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify($json)}}",
+        "options": {
+          "timeout": 900000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000,
+      "id": "asm-2026-4",
+      "name": "4 Sondeo web TLS",
+      "position": [
+        690,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.ASM_API_URL}}/api/internal/monitor/rules",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify($json)}}",
+        "options": {
+          "timeout": 900000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000,
+      "id": "asm-2026-5",
+      "name": "5 Reglas deterministas",
+      "position": [
+        920,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.ASM_API_URL}}/api/internal/monitor/ai",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify($json)}}",
+        "options": {
+          "timeout": 900000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000,
+      "id": "asm-2026-6",
+      "name": "6 LangChain Ollama",
+      "position": [
+        1150,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.ASM_API_URL}}/api/internal/monitor/persist",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify($json)}}",
+        "options": {
+          "timeout": 900000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000,
+      "id": "asm-2026-7",
+      "name": "7 Persistencia y diff",
+      "position": [
+        1380,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "typeValidation": "strict"
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{$json.urgent}}",
+                    "rightValue": true,
+                    "operator": {
+                      "type": "boolean",
+                      "operation": "true",
+                      "singleValue": true
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra"
+        }
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3,
+      "id": "asm-2026-8",
+      "name": "8 Distribución por severidad",
+      "position": [
+        1610,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.ASM_API_URL}}/api/internal/monitor/alerts",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify($json)}}",
+        "options": {
+          "timeout": 900000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000,
+      "id": "asm-2026-9",
+      "name": "9 Alertas y tickets",
+      "position": [
+        1840,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.ASM_API_URL}}/api/internal/monitor/reports",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify($json)}}",
+        "options": {
+          "timeout": 900000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000,
+      "id": "asm-2026-10",
+      "name": "10 Reportes",
+      "position": [
+        2070,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.ASM_API_URL}}/api/internal/monitor/finalize",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify($json)}}",
+        "options": {
+          "timeout": 900000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000,
+      "id": "asm-2026-11",
+      "name": "11 Auditoría y desbloqueo",
+      "position": [
+        2300,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "1 Schedule semanal": {
+      "main": [
+        [
+          {
+            "node": "2 Alcance autorizado",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "2 Alcance autorizado": {
+      "main": [
+        [
+          {
+            "node": "3 Descubrimiento CT DNS",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "3 Descubrimiento CT DNS": {
+      "main": [
+        [
+          {
+            "node": "4 Sondeo web TLS",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "4 Sondeo web TLS": {
+      "main": [
+        [
+          {
+            "node": "5 Reglas deterministas",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "5 Reglas deterministas": {
+      "main": [
+        [
+          {
+            "node": "6 LangChain Ollama",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "6 LangChain Ollama": {
+      "main": [
+        [
+          {
+            "node": "7 Persistencia y diff",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "7 Persistencia y diff": {
+      "main": [
+        [
+          {
+            "node": "8 Distribución por severidad",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "8 Distribución por severidad": {
+      "main": [
+        [
+          {
+            "node": "9 Alertas y tickets",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "9 Alertas y tickets",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "9 Alertas y tickets": {
+      "main": [
+        [
+          {
+            "node": "10 Reportes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "10 Reportes": {
+      "main": [
+        [
+          {
+            "node": "11 Auditoría y desbloqueo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/Lima",
+    "errorWorkflow": "asmAuthorizedErrors2026"
+  },
+  "versionId": "20261121"
+}

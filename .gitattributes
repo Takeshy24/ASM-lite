@@ -1,0 +1,10 @@
+* text=auto eol=lf
+# Research artifacts must retain the exact bytes used in their SHA-256 manifests.
+datasets/tranco/** -text whitespace=cr-at-eol
+datasets/tranco/tranco200/*.csv -diff
+backend/app/data/tranco/** -text
+*.joblib binary
+*.docx binary
+*.pdf binary
+*.png binary
+*.zip binary

@@ -1,0 +1,390 @@
+{
+  "sources": [
+    {
+      "date": "2025-09-29",
+      "list_id": "6GQQX",
+      "rows": 200000,
+      "download": "https://tranco-list.eu/download/6GQQX/200000",
+      "sha256": "ffa88a83f0ebd8285de1f592454bebd70b3114165160c6168ff7d279b771d5bf"
+    },
+    {
+      "date": "2025-10-06",
+      "list_id": "VQNZN",
+      "rows": 200000,
+      "download": "https://tranco-list.eu/download/VQNZN/200000",
+      "sha256": "464528de0e8aeddb8424c37cc3e7b858c1bc00e8d484a40464b156481fd07a8f"
+    },
+    {
+      "date": "2025-10-13",
+      "list_id": "GV2PK",
+      "rows": 200000,
+      "download": "https://tranco-list.eu/download/GV2PK/200000",
+      "sha256": "201489c02f63e9dbe7622b7af69b0b2aaf056d88dcf0c7d1bfca3ac5c3d165b6"
+    },
+    {
+      "date": "2025-10-20",
+      "list_id": "2NKY9",
+      "rows": 200000,
+      "download": "https://tranco-list.eu/download/2NKY9/200000",
+      "sha256": "ed89835c7039485500a7be0cba9165a776c352b2f0fbd6c46ec9be40c1a66672"
+    },
+    {
+      "date": "2025-10-27",
+      "list_id": "4N37X",
+      "rows": 200000,
+      "download": "https://tranco-list.eu/download/4N37X/200000",
+      "sha256": "28007049867472ca4a75b96dc1b3703e50b680d4cda3b2f7c81d89fe5be7af1c"
+    },
+    {
+      "date": "2025-11-03",
+      "list_id": "QW744",
+      "rows": 200000,
+      "download": "https://tranco-list.eu/download/QW744/200000",
+      "sha256": "b576a00785d85169e401bd9a7a04930a59b71cd09b4b245ed5e74007855ab26e"
+    },
+    {
+      "date": "2025-11-10",
+      "list_id": "YLW5G",
+      "rows": 200000,
+      "download": "https://tranco-list.eu/download/YLW5G/200000",
+      "sha256": "205d51a4dca34cd759368a3ad609ed1be3febe43f1df6cffb58c00c79266302d"
+    },
+    {
+      "date": "2025-11-17",
+      "list_id": "3Q55L",
+      "rows": 200000,
+      "download": "https://tranco-list.eu/download/3Q55L/200000",
+      "sha256": "114b01fedc6e659113855ddd779472ac52a48d09ee46e376705109f6ac818aa1"
+    },
+    {
+      "date": "2025-11-24",
+      "list_id": "PLX8J",
+      "rows": 200000,
+      "download": "https://tranco-list.eu/download/PLX8J/200000",
+      "sha256": "8ff587a29f17c41d86470169f087c34701bd69c2a36e55f7db7563eaf4d6994d"
+    },
+    {
+      "date": "2025-12-01",
+      "list_id": "6GWKX",
+      "rows": 200000,
+      "download": "https://tranco-list.eu/download/6GWKX/200000",
+      "sha256": "e6a0eb200a4978437b338a68f6f633fa53ee1c98501c2e5a0c69e15dad91e675"
+    }
+  ],
+  "cutoffs": [
+    {
+      "cutoff": 10000,
+      "unique_domains": 11232,
+      "episodes": 1271,
+      "return_7d": 118,
+      "return_14d_only": 63,
+      "no_return_14d": 1090,
+      "still_present_in_top_200k_at_onset": 1268,
+      "rapid_returns_previously_in_bottom_decile": 148,
+      "return_14d_total": 181,
+      "return_14d_pct": 14.240755,
+      "k1_alerts": 1271,
+      "k2_alerts": 1153,
+      "k3_alerts": 1090,
+      "k1_alerts_with_return": 181,
+      "k2_alerts_with_return": 63,
+      "k3_alerts_with_return": 0,
+      "extended_cohort_k3_alerts": 703,
+      "extended_cohort_returns_days_21_28": 42
+    },
+    {
+      "cutoff": 50000,
+      "unique_domains": 57086,
+      "episodes": 6986,
+      "return_7d": 485,
+      "return_14d_only": 413,
+      "no_return_14d": 6088,
+      "still_present_in_top_200k_at_onset": 6873,
+      "rapid_returns_previously_in_bottom_decile": 683,
+      "return_14d_total": 898,
+      "return_14d_pct": 12.85428,
+      "k1_alerts": 6986,
+      "k2_alerts": 6501,
+      "k3_alerts": 6088,
+      "k1_alerts_with_return": 898,
+      "k2_alerts_with_return": 413,
+      "k3_alerts_with_return": 0,
+      "extended_cohort_k3_alerts": 4057,
+      "extended_cohort_returns_days_21_28": 437
+    },
+    {
+      "cutoff": 100000,
+      "unique_domains": 119614,
+      "episodes": 21194,
+      "return_7d": 2945,
+      "return_14d_only": 1372,
+      "no_return_14d": 16877,
+      "still_present_in_top_200k_at_onset": 20549,
+      "rapid_returns_previously_in_bottom_decile": 3976,
+      "return_14d_total": 4317,
+      "return_14d_pct": 20.368972,
+      "k1_alerts": 21194,
+      "k2_alerts": 18249,
+      "k3_alerts": 16877,
+      "k1_alerts_with_return": 4317,
+      "k2_alerts_with_return": 1372,
+      "k3_alerts_with_return": 0,
+      "extended_cohort_k3_alerts": 11384,
+      "extended_cohort_returns_days_21_28": 733
+    }
+  ],
+  "weeks": [
+    {
+      "cutoff": 10000,
+      "onset": "2025-10-06",
+      "episodes": 184,
+      "return_7d": 3,
+      "return_14d_only": 40,
+      "no_return_14d": 141,
+      "still_present_in_top_200k_at_onset": 184,
+      "rapid_returns_previously_in_bottom_decile": 41,
+      "return_14d_pct": 23.369565,
+      "pooled_return_14d_pct_without_week": 12.695492
+    },
+    {
+      "cutoff": 10000,
+      "onset": "2025-10-13",
+      "episodes": 169,
+      "return_7d": 61,
+      "return_14d_only": 4,
+      "no_return_14d": 104,
+      "still_present_in_top_200k_at_onset": 168,
+      "rapid_returns_previously_in_bottom_decile": 61,
+      "return_14d_pct": 38.461538,
+      "pooled_return_14d_pct_without_week": 10.526316
+    },
+    {
+      "cutoff": 10000,
+      "onset": "2025-10-20",
+      "episodes": 276,
+      "return_7d": 5,
+      "return_14d_only": 0,
+      "no_return_14d": 271,
+      "still_present_in_top_200k_at_onset": 276,
+      "rapid_returns_previously_in_bottom_decile": 1,
+      "return_14d_pct": 1.811594,
+      "pooled_return_14d_pct_without_week": 17.688442
+    },
+    {
+      "cutoff": 10000,
+      "onset": "2025-10-27",
+      "episodes": 112,
+      "return_7d": 3,
+      "return_14d_only": 3,
+      "no_return_14d": 106,
+      "still_present_in_top_200k_at_onset": 112,
+      "rapid_returns_previously_in_bottom_decile": 1,
+      "return_14d_pct": 5.357143,
+      "pooled_return_14d_pct_without_week": 15.099223
+    },
+    {
+      "cutoff": 10000,
+      "onset": "2025-11-03",
+      "episodes": 93,
+      "return_7d": 9,
+      "return_14d_only": 3,
+      "no_return_14d": 81,
+      "still_present_in_top_200k_at_onset": 92,
+      "rapid_returns_previously_in_bottom_decile": 9,
+      "return_14d_pct": 12.903226,
+      "pooled_return_14d_pct_without_week": 14.34635
+    },
+    {
+      "cutoff": 10000,
+      "onset": "2025-11-10",
+      "episodes": 176,
+      "return_7d": 27,
+      "return_14d_only": 11,
+      "no_return_14d": 138,
+      "still_present_in_top_200k_at_onset": 175,
+      "rapid_returns_previously_in_bottom_decile": 29,
+      "return_14d_pct": 21.590909,
+      "pooled_return_14d_pct_without_week": 13.059361
+    },
+    {
+      "cutoff": 10000,
+      "onset": "2025-11-17",
+      "episodes": 261,
+      "return_7d": 10,
+      "return_14d_only": 2,
+      "no_return_14d": 249,
+      "still_present_in_top_200k_at_onset": 261,
+      "rapid_returns_previously_in_bottom_decile": 6,
+      "return_14d_pct": 4.597701,
+      "pooled_return_14d_pct_without_week": 16.732673
+    },
+    {
+      "cutoff": 50000,
+      "onset": "2025-10-06",
+      "episodes": 1129,
+      "return_7d": 43,
+      "return_14d_only": 91,
+      "no_return_14d": 995,
+      "still_present_in_top_200k_at_onset": 1116,
+      "rapid_returns_previously_in_bottom_decile": 57,
+      "return_14d_pct": 11.868911,
+      "pooled_return_14d_pct_without_week": 13.044221
+    },
+    {
+      "cutoff": 50000,
+      "onset": "2025-10-13",
+      "episodes": 670,
+      "return_7d": 48,
+      "return_14d_only": 15,
+      "no_return_14d": 607,
+      "still_present_in_top_200k_at_onset": 635,
+      "rapid_returns_previously_in_bottom_decile": 50,
+      "return_14d_pct": 9.402985,
+      "pooled_return_14d_pct_without_week": 13.220393
+    },
+    {
+      "cutoff": 50000,
+      "onset": "2025-10-20",
+      "episodes": 1158,
+      "return_7d": 76,
+      "return_14d_only": 97,
+      "no_return_14d": 985,
+      "still_present_in_top_200k_at_onset": 1148,
+      "rapid_returns_previously_in_bottom_decile": 154,
+      "return_14d_pct": 14.939551,
+      "pooled_return_14d_pct_without_week": 12.439945
+    },
+    {
+      "cutoff": 50000,
+      "onset": "2025-10-27",
+      "episodes": 848,
+      "return_7d": 62,
+      "return_14d_only": 76,
+      "no_return_14d": 710,
+      "still_present_in_top_200k_at_onset": 838,
+      "rapid_returns_previously_in_bottom_decile": 126,
+      "return_14d_pct": 16.273585,
+      "pooled_return_14d_pct_without_week": 12.381883
+    },
+    {
+      "cutoff": 50000,
+      "onset": "2025-11-03",
+      "episodes": 856,
+      "return_7d": 82,
+      "return_14d_only": 14,
+      "no_return_14d": 760,
+      "still_present_in_top_200k_at_onset": 848,
+      "rapid_returns_previously_in_bottom_decile": 83,
+      "return_14d_pct": 11.214953,
+      "pooled_return_14d_pct_without_week": 13.083197
+    },
+    {
+      "cutoff": 50000,
+      "onset": "2025-11-10",
+      "episodes": 1125,
+      "return_7d": 93,
+      "return_14d_only": 37,
+      "no_return_14d": 995,
+      "still_present_in_top_200k_at_onset": 1116,
+      "rapid_returns_previously_in_bottom_decile": 66,
+      "return_14d_pct": 11.555556,
+      "pooled_return_14d_pct_without_week": 13.103566
+    },
+    {
+      "cutoff": 50000,
+      "onset": "2025-11-17",
+      "episodes": 1200,
+      "return_7d": 81,
+      "return_14d_only": 83,
+      "no_return_14d": 1036,
+      "still_present_in_top_200k_at_onset": 1172,
+      "rapid_returns_previously_in_bottom_decile": 147,
+      "return_14d_pct": 13.666667,
+      "pooled_return_14d_pct_without_week": 12.685793
+    },
+    {
+      "cutoff": 100000,
+      "onset": "2025-10-06",
+      "episodes": 2764,
+      "return_7d": 39,
+      "return_14d_only": 861,
+      "no_return_14d": 1864,
+      "still_present_in_top_200k_at_onset": 2548,
+      "rapid_returns_previously_in_bottom_decile": 844,
+      "return_14d_pct": 32.561505,
+      "pooled_return_14d_pct_without_week": 18.540423
+    },
+    {
+      "cutoff": 100000,
+      "onset": "2025-10-13",
+      "episodes": 2778,
+      "return_7d": 1552,
+      "return_14d_only": 63,
+      "no_return_14d": 1163,
+      "still_present_in_top_200k_at_onset": 2710,
+      "rapid_returns_previously_in_bottom_decile": 1495,
+      "return_14d_pct": 58.135349,
+      "pooled_return_14d_pct_without_week": 14.672024
+    },
+    {
+      "cutoff": 100000,
+      "onset": "2025-10-20",
+      "episodes": 4827,
+      "return_7d": 15,
+      "return_14d_only": 10,
+      "no_return_14d": 4802,
+      "still_present_in_top_200k_at_onset": 4805,
+      "rapid_returns_previously_in_bottom_decile": 13,
+      "return_14d_pct": 0.51792,
+      "pooled_return_14d_pct_without_week": 26.223499
+    },
+    {
+      "cutoff": 100000,
+      "onset": "2025-10-27",
+      "episodes": 1933,
+      "return_7d": 36,
+      "return_14d_only": 23,
+      "no_return_14d": 1874,
+      "still_present_in_top_200k_at_onset": 1904,
+      "rapid_returns_previously_in_bottom_decile": 48,
+      "return_14d_pct": 3.05225,
+      "pooled_return_14d_pct_without_week": 22.106848
+    },
+    {
+      "cutoff": 100000,
+      "onset": "2025-11-03",
+      "episodes": 1855,
+      "return_7d": 37,
+      "return_14d_only": 137,
+      "no_return_14d": 1681,
+      "still_present_in_top_200k_at_onset": 1811,
+      "rapid_returns_previously_in_bottom_decile": 127,
+      "return_14d_pct": 9.380054,
+      "pooled_return_14d_pct_without_week": 21.423031
+    },
+    {
+      "cutoff": 100000,
+      "onset": "2025-11-10",
+      "episodes": 3696,
+      "return_7d": 1215,
+      "return_14d_only": 253,
+      "no_return_14d": 2228,
+      "still_present_in_top_200k_at_onset": 3484,
+      "rapid_returns_previously_in_bottom_decile": 1395,
+      "return_14d_pct": 39.718615,
+      "pooled_return_14d_pct_without_week": 16.281861
+    },
+    {
+      "cutoff": 100000,
+      "onset": "2025-11-17",
+      "episodes": 3341,
+      "return_7d": 51,
+      "return_14d_only": 25,
+      "no_return_14d": 3265,
+      "still_present_in_top_200k_at_onset": 3287,
+      "rapid_returns_previously_in_bottom_decile": 54,
+      "return_14d_pct": 2.274768,
+      "pooled_return_14d_pct_without_week": 23.755111
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "task": "Predict reentry into top 100000 within 14 days at first absence",
+  "target": "reentry_14d",
+  "features": [
+    "previous_rank",
+    "onset_rank_capped",
+    "rank_delta",
+    "absent_top200k"
+  ],
+  "seed": 42,
+  "versions": {
+    "python": "3.11.0",
+    "sklearn": "1.9.1",
+    "numpy": "2.4.6",
+    "pandas": "2.3.3"
+  },
+  "input_rows": 2000000,
+  "episodes": 21194,
+  "positives": 4317,
+  "eda": {
+    "feature_summary": {
+      "previous_rank": {
+        "count": 21194.0,
+        "mean": 92084.863593,
+        "std": 12451.096039,
+        "min": 2101.0,
+        "25%": 91255.25,
+        "50%": 96677.0,
+        "75%": 98605.0,
+        "max": 100000.0
+      },
+      "onset_rank_capped": {
+        "count": 21194.0,
+        "mean": 111163.219496,
+        "std": 18567.019072,
+        "min": 100001.0,
+        "25%": 101959.25,
+        "50%": 105062.5,
+        "75%": 113962.0,
+        "max": 200001.0
+      },
+      "rank_delta": {
+        "count": 21194.0,
+        "mean": 19078.355903,
+        "std": 26761.290517,
+        "min": 94.0,
+        "25%": 5151.0,
+        "50%": 12276.0,
+        "75%": 20628.5,
+        "max": 197900.0
+      },
+      "absent_top200k": {
+        "count": 21194.0,
+        "mean": 0.030433,
+        "std": 0.17178,
+        "min": 0.0,
+        "25%": 0.0,
+        "50%": 0.0,
+        "75%": 0.0,
+        "max": 1.0
+      }
+    },
+    "missing_cells": 0,
+    "weeks": [
+      {
+        "onset": "2025-10-06",
+        "size": 2764,
+        "sum": 900,
+        "mean": 0.3256150506512301
+      },
+      {
+        "onset": "2025-10-13",
+        "size": 2778,
+        "sum": 1615,
+        "mean": 0.5813534917206623
+      },
+      {
+        "onset": "2025-10-20",
+        "size": 4827,
+        "sum": 25,
+        "mean": 0.005179200331468821
+      },
+      {
+        "onset": "2025-10-27",
+        "size": 1933,
+        "sum": 59,
+        "mean": 0.030522503879979308
+      },
+      {
+        "onset": "2025-11-03",
+        "size": 1855,
+        "sum": 174,
+        "mean": 0.09380053908355795
+      },
+      {
+        "onset": "2025-11-10",
+        "size": 3696,
+        "sum": 1468,
+        "mean": 0.3971861471861472
+      },
+      {
+        "onset": "2025-11-17",
+        "size": 3341,
+        "sum": 76,
+        "mean": 0.022747680335228972
+      }
+    ]
+  },
+  "splits": {
+    "train": {
+      "n": 10369,
+      "positives": 2540,
+      "onset_min": "2025-10-06",
+      "onset_max": "2025-10-20",
+      "labels_until": "2025-11-03",
+      "unique_domains": 10367
+    },
+    "validation": {
+      "n": 1625,
+      "positives": 137,
+      "onset_min": "2025-11-03",
+      "onset_max": "2025-11-03",
+      "labels_until": "2025-11-17",
+      "unique_domains": 1625
+    },
+    "test": {
+      "n": 3243,
+      "positives": 59,
+      "onset_min": "2025-11-17",
+      "onset_max": "2025-11-17",
+      "labels_until": "2025-12-01",
+      "unique_domains": 3243
+    }
+  },
+  "excluded_validation_repeated_domains": 230,
+  "excluded_test_repeated_domains": 98,
+  "excluded_total": 5957,
+  "split_protocol": "Training Oct 6–20; embargo Oct 27; validation Nov 3; embargo Nov 10; test Nov 17. Exclude domains previously used. Outcomes available by next decision date; rolling 30-day source windows still overlap.",
+  "validation_candidates_at_0_5": {
+    "logistic_regression": {
+      "n": 1625,
+      "positives": 137,
+      "prevalence": 0.0843076923076923,
+      "average_precision": 0.13843686060634003,
+      "roc_auc": 0.6031021897810218,
+      "brier": 0.1751456753374307,
+      "precision": 0.13390928725701945,
+      "recall": 0.45255474452554745,
+      "f1": 0.20666666666666667,
+      "confusion_matrix": [
+        [
+          1087,
+          401
+        ],
+        [
+          75,
+          62
+        ]
+      ]
+    },
+    "hist_gradient_boosting": {
+      "n": 1625,
+      "positives": 137,
+      "prevalence": 0.0843076923076923,
+      "average_precision": 0.14726136650747118,
+      "roc_auc": 0.663134761792638,
+      "brier": 0.17744585504810584,
+      "precision": 0.14705882352941177,
+      "recall": 0.40145985401459855,
+      "f1": 0.21526418786692758,
+      "confusion_matrix": [
+        [
+          1169,
+          319
+        ],
+        [
+          82,
+          55
+        ]
+      ]
+    }
+  },
+  "selection": "Highest validation average precision; threshold maximizes validation F1; test used once after selection.",
+  "selected_model": "hist_gradient_boosting",
+  "threshold": 0.8079185440060082,
+  "test": {
+    "n": 3243,
+    "positives": 59,
+    "prevalence": 0.018193031144002468,
+    "average_precision": 0.14728808373996316,
+    "roc_auc": 0.7632601567157823,
+    "brier": 0.05450798147885599,
+    "precision": 0.2222222222222222,
+    "recall": 0.2033898305084746,
+    "f1": 0.21238938053097345,
+    "confusion_matrix": [
+      [
+        3142,
+        42
+      ],
+      [
+        47,
+        12
+      ]
+    ]
+  },
+  "baseline_test": {
+    "n": 3243,
+    "positives": 59,
+    "prevalence": 0.018193031144002468,
+    "average_precision": 0.018193031144002468,
+    "roc_auc": 0.5,
+    "brier": 0.06928572982345604,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "confusion_matrix": [
+      [
+        3184,
+        0
+      ],
+      [
+        59,
+        0
+      ]
+    ]
+  },
+  "model_sha256": "a377a6546cd54e1af87fad79be35fde63e35aebe70a965e2a7ef9bb9a1c78b92",
+  "episodes_sha256": "def4fbfee0938137404a27c03b71dc09032f50d6365e24b541fc92d6abfcc854",
+  "test_predictions_sha256": "8538398d67b3f396bbecb0ad59414c538643439c42c2a2c72a234ead93fa9fd0",
+  "crisp_dm": [
+    {
+      "phase": "business_understanding",
+      "result": "Support review of ranking exits by estimating short-term reentry; no automatic asset retirement."
+    },
+    {
+      "phase": "data_understanding",
+      "result": "Verify ten SHA-256 files; EDA of 21194 episodes and class prevalence by week."
+    },
+    {
+      "phase": "data_preparation",
+      "result": "Four onset-only numeric features; rank beyond observed depth encoded 200001; temporal embargo and domain exclusion."
+    },
+    {
+      "phase": "modeling",
+      "result": "Fit standardized logistic regression and histogram gradient boosting using training only."
+    },
+    {
+      "phase": "evaluation",
+      "result": "Select on validation AP and F1; report test AP, ROC AUC, Brier, precision, recall, F1 and confusion matrix with prior baseline."
+    },
+    {
+      "phase": "deployment",
+      "result": "Local inference API feeds primary React and Streamlit engine. Hosting and GitHub are prepared, unpublished."
+    }
+  ],
+  "limitations": [
+    "One final test week and a small validation cohort; no external validation.",
+    "Rankings use overlapping 30-day windows; temporal dependence remains.",
+    "Reentry is not vulnerability, incident, asset ownership or organizational retirement.",
+    "Threshold optimizes statistical F1, not validated operator cost.",
+    "No claim of model probability calibration or prospective production benefit."
+  ]
+}

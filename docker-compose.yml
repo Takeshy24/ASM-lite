@@ -1,0 +1,125 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: asm
+      POSTGRES_USER: asm
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes: ["pgdata:/var/lib/postgresql/data", "./database/init:/docker-entrypoint-initdb.d:ro"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U asm -d asm"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes", "--requirepass", "${REDIS_PASSWORD:?Set REDIS_PASSWORD in .env}"]
+    volumes: ["redisdata:/data"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "-a", "${REDIS_PASSWORD}", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+  api:
+    build: ./backend
+    environment:
+      ASM_SECRET_KEY: ${ASM_SECRET_KEY:?Set ASM_SECRET_KEY in .env}
+      ASM_DATABASE_URL: postgresql+psycopg://asm:${POSTGRES_PASSWORD}@postgres:5432/asm
+      ASM_REDIS_URL: redis://:${REDIS_PASSWORD}@redis:6379/0
+      ASM_ADMIN_PASSWORD: ${ASM_ADMIN_PASSWORD:?Set ASM_ADMIN_PASSWORD}
+      ASM_CORS_ORIGINS: ${ASM_CORS_ORIGINS:-http://localhost:5173}
+      ASM_LLM_URL: http://ai-service:8001
+      ASM_CHAT_OLLAMA_URL: http://ollama:11434
+      ASM_SCANNER_URL: http://scanner:8003
+      ASM_N8N_URL: http://n8n:5678
+      ASM_API_URL: http://api:8000
+      ASM_UI_URL: http://127.0.0.1:8502
+      ASM_SERVICE_TOKEN: ${ASM_SERVICE_TOKEN:?Set ASM_SERVICE_TOKEN}
+      ASM_OUTPUT_DIR: /srv/output
+      ASM_SCAN_ENABLED: "false"
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["reportsdata:/srv/output"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 8
+  ai-service:
+    build: ./ai-service
+    environment:
+      OLLAMA_BASE_URL: http://ollama:11434
+      OLLAMA_MODEL: ${ASM_LLM_MODEL:-llama3.2:3b}
+    expose: ["8001"]
+    depends_on: [ollama]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health')"]
+      interval: 20s
+      timeout: 5s
+      retries: 8
+  scanner:
+    build: ./scanner
+    environment:
+      ASM_SCAN_ENABLED: "false"
+      ASM_SCANNER_MODE: disabled
+      ASM_SERVICE_TOKEN: ${ASM_SERVICE_TOKEN:?Set ASM_SERVICE_TOKEN}
+      ASM_LAB_ALLOWLIST: ${ASM_LAB_ALLOWLIST:-}
+      ASM_LAB_AUTHORIZATION_REF: ${ASM_LAB_AUTHORIZATION_REF:-}
+      ASM_IDS_WINDOW_APPROVED: ${ASM_IDS_WINDOW_APPROVED:-false}
+      ASM_FIXED_SOURCE_IP: ${ASM_FIXED_SOURCE_IP:-}
+      ASM_LAB_ALLOW_PRIVATE: ${ASM_LAB_ALLOW_PRIVATE:-false}
+      ASM_LAB_HOST_ALLOWLIST: ${ASM_LAB_HOST_ALLOWLIST:-}
+      ASM_CT_ENABLED: "false"
+      ASM_SCAN_WINDOW_START: ${ASM_SCAN_WINDOW_START:-}
+      ASM_SCAN_WINDOW_END: ${ASM_SCAN_WINDOW_END:-}
+    expose: ["8003"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8003/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 8
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: http://127.0.0.1:8000
+        VITE_ENGINE_URL: http://127.0.0.1:8502
+    ports: ["127.0.0.1:5173:80"]
+    depends_on:
+      api: {condition: service_healthy}
+  engine:
+    build: ./streamlit_app
+    environment:
+      ASM_ENGINE_ONLY: "true"
+      ASM_API_URL: http://api:8000
+    ports: ["127.0.0.1:8502:8501"]
+  ollama:
+    image: ollama/ollama:latest
+    volumes: ["ollamadata:/root/.ollama"]
+    expose: ["11434"]
+  n8n:
+    image: n8nio/n8n:latest
+    environment:
+      N8N_ENCRYPTION_KEY: ${N8N_ENCRYPTION_KEY:?Set N8N_ENCRYPTION_KEY}
+      DB_TYPE: postgresdb
+      DB_POSTGRESDB_HOST: postgres
+      DB_POSTGRESDB_DATABASE: asm
+      DB_POSTGRESDB_USER: asm
+      DB_POSTGRESDB_PASSWORD: ${POSTGRES_PASSWORD}
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      ASM_SCAN_ENABLED: "false"
+      ASM_API_URL: http://api:8000
+      ASM_AI_URL: http://ai-service:8001
+      SCANNER_URL: http://scanner:8003
+      ASM_SERVICE_TOKEN: ${ASM_SERVICE_TOKEN:?Set ASM_SERVICE_TOKEN}
+    ports: ["127.0.0.1:5678:5678"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+volumes:
+  pgdata:
+  redisdata:
+  ollamadata:
+  reportsdata:

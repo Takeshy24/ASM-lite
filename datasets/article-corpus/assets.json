@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "root_domain": "public-firing-range.appspot.com",
+    "fqdn": "public-firing-range.appspot.com",
+    "port": 443,
+    "protocol": "https"
+  },
+  {
+    "id": 2,
+    "root_domain": "badssl.com",
+    "fqdn": "self-signed.badssl.com",
+    "port": 443,
+    "protocol": "https"
+  },
+  {
+    "id": 3,
+    "root_domain": "badssl.com",
+    "fqdn": "expired.badssl.com",
+    "port": 443,
+    "protocol": "https"
+  },
+  {
+    "id": 4,
+    "root_domain": "badssl.com",
+    "fqdn": "mixed.badssl.com",
+    "port": 443,
+    "protocol": "https"
+  },
+  {
+    "id": 5,
+    "root_domain": "badssl.com",
+    "fqdn": "rc4.badssl.com",
+    "port": 443,
+    "protocol": "https"
+  },
+  {
+    "id": 6,
+    "root_domain": "badssl.com",
+    "fqdn": "hsts.badssl.com",
+    "port": 443,
+    "protocol": "https"
+  }
+]

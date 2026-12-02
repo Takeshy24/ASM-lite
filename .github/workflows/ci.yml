@@ -1,0 +1,27 @@
+name: Validate without deployment
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  frontend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci && npm run build
+        working-directory: frontend
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        component: [backend, scanner, ai-service, streamlit_app]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r backend/requirements.txt -r streamlit_app/requirements.txt -r ai-service/requirements.txt -r scanner/requirements.txt -c backend/constraints-ai.txt
+      - run: python -m unittest discover -s tests -v
+        working-directory: ${{ matrix.component }}

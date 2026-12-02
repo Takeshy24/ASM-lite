@@ -1,0 +1,24 @@
+.env
+**/.venv/
+**/__pycache__/
+**/node_modules/
+**/*.db
+**/*.db-journal
+tmp/
+output/
+n8n/local-data/
+frontend/dist/
+doc_work/master_update/*_render/
+
+**/.streamlit/secrets.toml
+*.pem
+*.key
+
+# Local authoring, caches and recovery files
+doc_work/
+acl-recovery/
+**/.repair-caniuse/
+*.log
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts

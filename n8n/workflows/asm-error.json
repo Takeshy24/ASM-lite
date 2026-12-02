@@ -1,0 +1,13 @@
+{
+  "name":"ASM-Lite | Manejo de errores y liberación",
+  "nodes":[
+    {"parameters":{},"id":"e1","name":"Error Trigger","type":"n8n-nodes-base.errorTrigger","typeVersion":1,"position":[0,0]},
+    {"parameters":{"jsCode":"const e=$json.execution||{}; return [{json:{action:'workflow_failed',execution_id:e.id||null,status:'failed',details:{workflow:e.workflowId||null,error:String($json.error?.message||'unknown').slice(0,500),lock_released:true}}}];"},"id":"e2","name":"Sanitize failure context","type":"n8n-nodes-base.code","typeVersion":2,"position":[240,0]},
+    {"parameters":{"operation":"delete","key":"asm:scan:lock"},"id":"e3","name":"Release Redis lock","type":"n8n-nodes-base.redis","typeVersion":1,"position":[480,0]},
+    {"parameters":{"method":"POST","url":"={{$env.ASM_API_URL}}/api/internal/log","sendHeaders":true,"headerParameters":{"parameters":[{"name":"Authorization","value":"=Bearer {{$env.ASM_SERVICE_TOKEN}}"}]},"sendBody":true,"specifyBody":"json","jsonBody":"={{JSON.stringify($json)}}","options":{"timeout":10000}},"id":"e4","name":"Audit failed execution","type":"n8n-nodes-base.httpRequest","typeVersion":4.2,"position":[720,0]}
+  ],
+  "connections":{"Error Trigger":{"main":[[{"node":"Sanitize failure context","type":"main","index":0}]]},"Sanitize failure context":{"main":[[{"node":"Release Redis lock","type":"main","index":0}]]},"Release Redis lock":{"main":[[{"node":"Audit failed execution","type":"main","index":0}]]}},
+  "active":false,
+  "settings":{"executionOrder":"v1"},
+  "versionId":"asm-error-v1"
+}

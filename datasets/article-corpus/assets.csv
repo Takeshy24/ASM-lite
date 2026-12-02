@@ -1,0 +1,7 @@
+id,root_domain,fqdn,port,protocol
+1,public-firing-range.appspot.com,public-firing-range.appspot.com,443,https
+2,badssl.com,self-signed.badssl.com,443,https
+3,badssl.com,expired.badssl.com,443,https
+4,badssl.com,mixed.badssl.com,443,https
+5,badssl.com,rc4.badssl.com,443,https
+6,badssl.com,hsts.badssl.com,443,https

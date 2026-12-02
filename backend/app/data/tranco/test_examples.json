@@ -1,0 +1,702 @@
+[
+  {
+    "domain": "0800076666.com.tw",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.1959552370781321,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "0spam.org",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.8542801299108002,
+    "predicted_reentry_14d": 1
+  },
+  {
+    "domain": "10.com.au",
+    "onset": "2025-11-17",
+    "reentry_14d": 1,
+    "probability_reentry_14d": 0.974622505748823,
+    "predicted_reentry_14d": 1
+  },
+  {
+    "domain": "101-bluepay.online",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.1959552370781321,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "101ph22.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.36509802508915246,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "104ph22.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.2609367027390514,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "106ph22.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.2609367027390514,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "107ph22.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.36509802508915246,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "10vj29j.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.05000906347125873,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "110ph22.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.2995237956064169,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1121hengheng.net",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.03268686577722103,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "11bet100.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.04138771660134352,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "123goal.co",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008097074783929374,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "123megasensa.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.4462485987321558,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "123test.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.7136263629256697,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "12goldensensa.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.04900569816874358,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "135bef.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.5416734607542514,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1365.go.kr",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.041306955494409645,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1384bets10.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.14671987355020297,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "14moviesda.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008097074783929374,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "18hfy93.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.02506028963044005,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "18servicesquality.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008097074783929374,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1921681001.one",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.11261914082560712,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "19yang19.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.041306955494409645,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1fb77.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.037904243933681754,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1filmy4wap.bar",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008877648693774979,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1filmy4wap.lol",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.03268686577722103,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1filmy4wep.cv",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008097074783929374,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1mcuci.xyz",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.03378872122850674,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1muslimapp.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 1,
+    "probability_reentry_14d": 0.28758902889908533,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1nto.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.2188024177055668,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1r1g.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.0008005817708829665,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1tamilblasters.yachts",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008877648693774979,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1tamilmv.dev",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.04616379224052572,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1tamilmv.diy",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.03268686577722103,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1tamilmv.gd",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.03268686577722103,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1tamilmv.sarl",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.03268686577722103,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1tamilyogi.bingo",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.03268686577722103,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1tamilyogi.place",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.03268686577722103,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1vj290p.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.0317021877805356,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "1xlite-13674.bar",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.09885943032970342,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "20m.es",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.24236213861082487,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "234togelpay.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.04900569816874358,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "24drama.to",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.14303530183459176,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "24hrbets.net",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.041306955494409645,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "299bet.bet",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.5559254190182545,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "29hokihoki.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.023118894579439202,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "2chb.net",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.05177038055226591,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "2fa-auth.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.05491069372573467,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "2fb77.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.05000906347125873,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "2go2.top",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.35404652310075047,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "2jf0l4m.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.18677445111039787,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "2jv4r5p.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.04437055287559746,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "2pay666.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008877648693774979,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "2pornoham.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008097074783929374,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "34olimp.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.03688671043032846,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "360kora.design",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.4287518761174422,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "360news4u.net",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008097074783929374,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "360s5.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.5442586104610153,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "369-joker.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008097074783929374,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "36vv3.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.7074895082966896,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "39vj0kh.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.18677445111039787,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "3bigstar.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.14006241384176432,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "3daitop.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.01874942352684611,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "3rdqpq.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.6539569476622592,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "3reyes.casino",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.041306955494409645,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "3xbet.pw",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008097074783929374,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "4029tv.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.6931211708730477,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "45progames.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.02571284406979126,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "469hd.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.021416726558183007,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "4daitop.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.37106468503021084,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "4jamin777.click",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.01874942352684611,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "4kporno.sbs",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.3082773872623787,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "50network.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.010306858138025102,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "555zk64.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.2024679965980558,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "55club.game",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.13813935943302694,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "55dddl.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.04437055287559746,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "55ll100.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.0408297373645412,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "56bdl.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.45154566983113514,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "58modal777.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008877648693774979,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "59789.win",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.042497375172015274,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "5kvideo365.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.008877648693774979,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "5movierulz.cheap",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.0005704983184826875,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "5movierulz.family",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.04793158450667904,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "5movierulz.fish",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.0005704983184826875,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "5movierulz.jetzt",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.07708704395332212,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "5movierulz.photos",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.020769092223722106,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "5movierulz.poker",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.0005704983184826875,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "5movierulz.salon",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.0005704983184826875,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "5movierulz2.info",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.25824159458508555,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "5porno365.net",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.024245215277131478,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "5starhdporn.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.7806914544141353,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "5yykklmk.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.07708704395332212,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "62mudah.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.2995237956064169,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "66yqf.top",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.03268686577722103,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "68xwebapp.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.20459056304525458,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "6945dpf9n9i.cc",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.0408297373645412,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "70lqxu.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.20459056304525458,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "777padi2.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.2609367027390514,
+    "predicted_reentry_14d": 0
+  },
+  {
+    "domain": "777vip1v.com",
+    "onset": "2025-11-17",
+    "reentry_14d": 0,
+    "probability_reentry_14d": 0.36038047454334043,
+    "predicted_reentry_14d": 0
+  }
+]

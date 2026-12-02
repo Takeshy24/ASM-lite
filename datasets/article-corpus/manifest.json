@@ -1,0 +1,29 @@
+{
+  "dataset_id": "asm-article-public-corpus-v1",
+  "assets": 6,
+  "findings": 9,
+  "sources": [
+    {
+      "name": "Google Firing Range",
+      "repository": "https://github.com/google/firing-range"
+    },
+    {
+      "name": "badssl.com",
+      "repository": "https://github.com/chromium/badssl.com"
+    }
+  ],
+  "provenance": "Export of the actual public-source records imported into the local installation and described in the manuscript.",
+  "limitations": [
+    "Published laboratory cases, not production incidents.",
+    "Imported descriptions, not current network measurements.",
+    "Reference severities are operational labels, not independent expert ground truth.",
+    "Nine findings are insufficient for operational supervised training."
+  ],
+  "licensing": "Original sources retain their licenses. No CC0 relicensing of third-party material is claimed. Review original licenses before public redistribution.",
+  "files": {
+    "assets.csv": "81c6e23c83df119f031badf00e9f440359e25c1f80461434305c290a011b1438",
+    "assets.json": "127169282baffc83d9925968706c04cfeda8a0fb46cc38c1d54513860249d71e",
+    "findings.csv": "5d1997273fd107f4e8dcbca503a6e122f3be7f9cde44265082f0fa916cd97a67",
+    "findings.json": "60ae1b7eefd4acc59a1c345781182ab10eb3dfa2bce70b63d04af69526eba2fe"
+  }
+}

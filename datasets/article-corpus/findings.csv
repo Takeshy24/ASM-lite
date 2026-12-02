@@ -1,0 +1,10 @@
+record_id,asset_id,fqdn,port,category,reference_severity,dataset_source,source_url,published_case,observation_type,independent_expert_label
+1,1,public-firing-range.appspot.com,443,cors_inseguro,Alta,Google Firing Range v0.48,https://public-firing-range.appspot.com/cors/index.html,CORS insecure dynamic origin and null origin tests,imported_published_test_case,False
+2,1,public-firing-range.appspot.com,443,xss_reflejado,Alta,Google Firing Range v0.48,https://public-firing-range.appspot.com/reflected/index.html,"Reflected XSS across HTML, CSS, event and JavaScript contexts",imported_published_test_case,False
+3,1,public-firing-range.appspot.com,443,hsts_inseguro,Media,Google Firing Range v0.48,https://public-firing-range.appspot.com/stricttransportsecurity/index.html,Missing and weak HSTS header variants,imported_published_test_case,False
+4,1,public-firing-range.appspot.com,443,libreria_vulnerable,Alta,Google Firing Range v0.48,https://public-firing-range.appspot.com/vulnerablelibraries/index.html,jQuery 1.8.1 vulnerable library test,imported_published_test_case,False
+5,1,public-firing-range.appspot.com,443,contenido_mixto,Media,Google Firing Range v0.48,https://public-firing-range.appspot.com/mixedcontent/index.html,HTTPS page loading a script over HTTP,imported_published_test_case,False
+6,2,self-signed.badssl.com,443,certificado_autofirmado,Alta,badssl.com public testbed,https://self-signed.badssl.com/,Self-signed certificate test,imported_published_test_case,False
+7,3,expired.badssl.com,443,certificado_expirado,Alta,badssl.com public testbed,https://expired.badssl.com/,Expired certificate test,imported_published_test_case,False
+8,4,mixed.badssl.com,443,contenido_mixto,Media,badssl.com public testbed,https://mixed.badssl.com/,Mixed content test,imported_published_test_case,False
+9,5,rc4.badssl.com,443,cifrado_obsoleto_rc4,Alta,badssl.com public testbed,https://rc4.badssl.com/,RC4 cipher test,imported_published_test_case,False

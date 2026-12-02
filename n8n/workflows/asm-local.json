@@ -1,0 +1,432 @@
+{
+  "id": "asmLocalEvidence001",
+  "name": "ASM Lite | Automatización local completa",
+  "nodes": [
+    {
+      "id": "local-trigger",
+      "name": "01 · Inicio local",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "asm-local",
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "asm-local",
+        "responseMode": "lastNode",
+        "options": {}
+      }
+    },
+    {
+      "id": "local-scope",
+      "name": "02 · scope",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        230,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8001/api/internal/local/scope",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify({run_id:$('01 · Inicio local').first().json.body.run_id})}}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    },
+    {
+      "id": "local-evidence",
+      "name": "03 · evidence",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        460,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8001/api/internal/local/evidence",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify({run_id:$('01 · Inicio local').first().json.body.run_id})}}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    },
+    {
+      "id": "local-rules",
+      "name": "04 · rules",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        690,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8001/api/internal/local/rules",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify({run_id:$('01 · Inicio local').first().json.body.run_id})}}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    },
+    {
+      "id": "local-ai",
+      "name": "05 · ai",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        920,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8001/api/internal/local/ai",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify({run_id:$('01 · Inicio local').first().json.body.run_id})}}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    },
+    {
+      "id": "local-persist",
+      "name": "06 · persist",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1150,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8001/api/internal/local/persist",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify({run_id:$('01 · Inicio local').first().json.body.run_id})}}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    },
+    {
+      "id": "local-diff",
+      "name": "07 · diff",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1380,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8001/api/internal/local/diff",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify({run_id:$('01 · Inicio local').first().json.body.run_id})}}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    },
+    {
+      "id": "local-alerts",
+      "name": "08 · alerts",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1610,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8001/api/internal/local/alerts",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify({run_id:$('01 · Inicio local').first().json.body.run_id})}}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    },
+    {
+      "id": "local-tickets",
+      "name": "09 · tickets",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1840,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8001/api/internal/local/tickets",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify({run_id:$('01 · Inicio local').first().json.body.run_id})}}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    },
+    {
+      "id": "local-reports",
+      "name": "10 · reports",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2070,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8001/api/internal/local/reports",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify({run_id:$('01 · Inicio local').first().json.body.run_id})}}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    },
+    {
+      "id": "local-audit",
+      "name": "11 · audit",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2300,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8001/api/internal/local/audit",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{$env.ASM_SERVICE_TOKEN}}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{JSON.stringify({run_id:$('01 · Inicio local').first().json.body.run_id})}}",
+        "options": {
+          "timeout": 180000
+        }
+      }
+    }
+  ],
+  "connections": {
+    "01 · Inicio local": {
+      "main": [
+        [
+          {
+            "node": "02 · scope",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "02 · scope": {
+      "main": [
+        [
+          {
+            "node": "03 · evidence",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "03 · evidence": {
+      "main": [
+        [
+          {
+            "node": "04 · rules",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "04 · rules": {
+      "main": [
+        [
+          {
+            "node": "05 · ai",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "05 · ai": {
+      "main": [
+        [
+          {
+            "node": "06 · persist",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "06 · persist": {
+      "main": [
+        [
+          {
+            "node": "07 · diff",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "07 · diff": {
+      "main": [
+        [
+          {
+            "node": "08 · alerts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "08 · alerts": {
+      "main": [
+        [
+          {
+            "node": "09 · tickets",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "09 · tickets": {
+      "main": [
+        [
+          {
+            "node": "10 · reports",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "10 · reports": {
+      "main": [
+        [
+          {
+            "node": "11 · audit",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveDataSuccessExecution": "all",
+    "saveDataErrorExecution": "all",
+    "errorWorkflow": "asmLocalErrors001"
+  }
+}
