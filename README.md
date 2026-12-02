@@ -4,7 +4,7 @@ Sistema de seguimiento de dominios con motor central de IA para predecir reingre
 
 - [Artículo actualizado con metodología CRISP-DM, resultados y citas APA](articulos/Articulo_Tranco_Motor_IA_APA.docx)
 - [Dataset real, manifiestos y reproducción](datasets/tranco/README.md)
-- [Preparación para despliegue, pendiente de ejecutar](deployment/HANDOFF.md)
+- [Despliegue en Render y operación](deployment/HANDOFF.md)
 - [Materiales históricos del estudio](reproducibilidad/README.md)
 
 React es la interfaz principal; FastAPI sirve la inferencia; PostgreSQL conserva usuarios y auditoría; Streamlit presenta el motor Python. El repositorio incluye el modelo entrenado, su SHA-256, las diez listas de Tranco, el EDA, las particiones temporales y las predicciones de prueba. Publicar el código no despliega servicios: los workflows de GitHub solo validan.
@@ -15,7 +15,15 @@ La pantalla principal de React y el motor Streamlit usan el modelo entrenado de 
 
 Datos reales: datasets/tranco/, diez listas verificadas (2 millones de registros), 21 194 episodios. Reproducción: `python scripts/align_tranco.py` y `python scripts/train_tranco_ai.py`. Instalar dependencias con `pip install -r backend/requirements.txt -c backend/constraints-ai.txt`.
 
-Resultados nuevos: backend/app/data/tranco/ai_report.json y datasets/tranco/ai_report.json. El artículo actualizado describe el experimento ejecutado; la versión original permanece intacta. El hosting permanece sin desplegar; esta revisión reúne el código y los materiales para su publicación en GitHub. Las notas históricas posteriores pueden describir estados anteriores del proyecto.
+Resultados nuevos: backend/app/data/tranco/ai_report.json y datasets/tranco/ai_report.json. El artículo actualizado describe el experimento ejecutado; la versión original permanece intacta. El 2 de diciembre de 2026 se desplegaron React, FastAPI, PostgreSQL y Streamlit en Render. Las notas y los reportes históricos pueden describir estados anteriores del proyecto.
+
+## Aplicación publicada
+
+- React: https://asm-lite-takeshy-web.onrender.com
+- Motor Python en Streamlit: https://asm-lite-takeshy-engine.onrender.com
+- API: https://asm-lite-takeshy-api.onrender.com/health
+
+Usuario inicial: `admin`. La contraseña de producción se consulta en Render, servicio `asm-lite-takeshy-api`, Environment, `ASM_ADMIN_PASSWORD`; no es la contraseña local. Se verificaron inicio de sesión, predicción en ambas interfaces y registro de auditoría en PostgreSQL. Todos los recursos usan planes gratuitos. La base gratuita vence el **1 de enero de 2027** y requiere migración antes de esa fecha para conservar el servicio. Los servicios gratuitos pueden suspenderse por inactividad y tardar en arrancar. El chatbot Ollama requiere un servidor de inferencia accesible adicional; el modelo predictivo Tranco ya funciona en la API.
 
 ## Inicio local en Windows
 
